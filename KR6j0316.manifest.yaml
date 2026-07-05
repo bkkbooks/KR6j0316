@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0316_000.yaml, hash: 'sha256:38a38df01465837cc7f7fbb359bb98f14a782f6a0c36bc5cac7892d3e1d59a85'}
-  - {seq: 1, filename: KR6j0316_001.yaml, hash: 'sha256:ad4913817bd536bf89d1c0409d7bd39efd67266ea57b2ff4f520e39aaeb4f07a'}
+  - {seq: 1, filename: KR6j0316_001.yaml, hash: 'sha256:abf5c44a77e2293e044c2172ea5f1703c10d5e43fa0ae435756097ef7c989adc'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0316_001.markers.yaml, hash: 'sha256:51d060199f8cccb18537bc05538f87847ecc5780f9285a8e8035a076ed60d32a'}
+  - {seq: 0, role: markers, filename: assets/KR6j0316_000.markers.yaml, hash: 'sha256:1dd74ef22ab0dcca66e42cd4a10c2b8f4baf3446b227feb5b20fc8eb55278fd2'}
+  - {seq: 1, role: markers, filename: assets/KR6j0316_001.markers.yaml, hash: 'sha256:7ff9f78bfab0e597615a6cc10e366e7fe5c2ffc3c45b76985c85668e49e5dd43'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 聖多羅菩薩梵讚
   type: juan
   level: 1
-hash: sha256:1677c30b05ce6b5821b59e2773b5703eae7eaf4b34dcc512a36ad8365ce84e60
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e1ab754440b9e07ba96ba33477b423be78cea76ead258ea029c1782625592467
